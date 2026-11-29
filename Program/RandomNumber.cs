@@ -1,16 +1,15 @@
-﻿//using System;
-//using System.Collections.Generic;
-//using System.Text;
+﻿using System;
 
 namespace Program;
-public interface INumberGenerator
-{
-    int GetNumber(int start, int end);
-}
+
 internal class RandomNumber : INumberGenerator
 {
     public int GetNumber(int start, int end)
     {
-        return new Random().Next(start, end + 1);
+        if (start > end)
+            throw new ArgumentException("Левая граница не может быть больше правой.");
+
+        int upperBound = end == int.MaxValue ? int.MaxValue : end + 1;
+        return Random.Shared.Next(start, upperBound);
     }
 }
