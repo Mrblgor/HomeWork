@@ -2,7 +2,7 @@
 
 namespace Program;
 
-internal class RandomNumber : INumberGenerator
+class RandomNumber : INumberGenerator
 {
     public int GetNumber(int start, int end)
     {

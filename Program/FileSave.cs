@@ -3,7 +3,7 @@ using System.IO;
 
 namespace Program;
 
-internal class FileSave(string filePath) : IFileSave
+class FileSave(string filePath) : IFileSave
 {
     private readonly string _filePath = filePath;
 

@@ -20,6 +20,7 @@ class Program
         Console.WriteLine("Привет, это Игра \"Угадай Число\" ");
 
         var menu = new ConsoleMenu(difficulties, input);
+        menu.OnMenuMessage += Console.WriteLine;
         DifficultyLevel? selectedDifficulty = menu.SelectDifficulty();
         if (selectedDifficulty is null)
             return;
