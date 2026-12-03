@@ -1,6 +1,6 @@
 ﻿namespace Program;
 
-internal class Test : IGameRules
+public class Test : IGameRules
 {
     public bool Control(int numbUser, int start, int end)
     {

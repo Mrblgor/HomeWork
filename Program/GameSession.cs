@@ -2,7 +2,7 @@
 
 namespace Program;
 
-class GameSession(
+public class GameSession(
     INumberGenerator generator,
     IGameRules rules,
     IUserInput input,

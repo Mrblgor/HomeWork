@@ -2,7 +2,7 @@
 
 namespace Program;
 
-class ConsoleInput : IUserInput
+public class ConsoleInput : IUserInput
 {
     public string? ReadLine() => Console.ReadLine();
 }

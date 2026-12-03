@@ -1,6 +1,6 @@
 ﻿namespace Program;
 
-class ConsoleMenu(IEnumerable<DifficultyLevel> difficulties, IUserInput input)
+public class ConsoleMenu(IEnumerable<DifficultyLevel> difficulties, IUserInput input)
 {
     public event Action<string>? OnMenuMessage;
 
